@@ -32,9 +32,9 @@ http://127.0.0.1:8000/admin
 ***
 Reference Links
 
-https://www.codingforentrepreneurs.com/blog/install-django-on-mac-or-linux
-https://docs.python-guide.org/dev/virtualenvs/#:~:text=virtualenv%20is%20a%20tool%20to,%24%20pip%20install%20virtualenv
-https://virtualenv.pypa.io/en/latest/
+1. https://www.codingforentrepreneurs.com/blog/install-django-on-mac-or-linux
+2. https://docs.python-guide.org/dev/virtualenvs/#:~:text=virtualenv%20is%20a%20tool%20to,%24%20pip%20install%20virtualenv
+3. https://virtualenv.pypa.io/en/latest/
 
 
 # GCP Keys
